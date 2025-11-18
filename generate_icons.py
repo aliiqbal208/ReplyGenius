@@ -1,5 +1,7 @@
 from PIL import Image, ImageDraw, ImageFont
 
+import utils.transport
+import utils.session
 def create_icon(size):
     # Create a new image with a transparent background
     image = Image.new('RGBA', (size, size), (0, 0, 0, 0))
